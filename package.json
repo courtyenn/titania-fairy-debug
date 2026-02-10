@@ -1,0 +1,17 @@
+{
+  "name": "titania-fairy-debug",
+  "module": "src/background/index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "bun run build.ts",
+    "typecheck": "bun tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/chrome": "^0.0.287"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
